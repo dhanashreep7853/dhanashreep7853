@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t">
+  <title id="t">Currently learning, building, and long-term goal</title>
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12151d"/>
+      <stop offset="1" stop-color="#171230"/>
+    </linearGradient>
+  </defs>
+  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+    <g>
+      <rect x="10" y="10" width="376" height="240" rx="18" fill="url(#c)" stroke="#ffffff" stroke-opacity="0.1"/>
+      <rect x="10" y="10" width="376" height="6" rx="3" fill="#22d3ee"/>
+      <text x="40" y="62" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#22d3ee" letter-spacing="3">LEARNING</text>
+      <text x="40" y="118" font-size="34" font-weight="700" fill="#f1f4f9">Java + Backend</text>
+      <text x="40" y="158" font-size="22" fill="#9aa4b2">Deeper ML evaluation</text>
+      <text x="40" y="192" font-size="22" fill="#9aa4b2">DevOps basics</text>
+    </g>
+    <g>
+      <rect x="412" y="10" width="376" height="240" rx="18" fill="url(#c)" stroke="#ffffff" stroke-opacity="0.1"/>
+      <rect x="412" y="10" width="376" height="6" rx="3" fill="#8b5cf6"/>
+      <text x="442" y="62" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#b8a2fb" letter-spacing="3">BUILDING</text>
+      <text x="442" y="118" font-size="34" font-weight="700" fill="#f1f4f9">FactoryPulse</text>
+      <text x="442" y="158" font-size="22" fill="#9aa4b2">Smarter fraud-detection model</text>
+      <text x="442" y="192" font-size="22" fill="#9aa4b2">More open-source reading</text>
+    </g>
+    <g>
+      <rect x="814" y="10" width="376" height="240" rx="18" fill="url(#c)" stroke="#ffffff" stroke-opacity="0.1"/>
+      <rect x="814" y="10" width="376" height="6" rx="3" fill="url(#a)"/>
+      <text x="844" y="62" font-family="'SFMono-Regular',Consolas,monospace" font-size="18" fill="#22d3ee" letter-spacing="3">NORTH STAR</text>
+      <text x="844" y="118" font-size="34" font-weight="700" fill="#f1f4f9">Become a founder</text>
+      <text x="844" y="158" font-size="22" fill="#9aa4b2">Build technology products</text>
+      <text x="844" y="192" font-size="22" fill="#9aa4b2">that solve real problems</text>
+    </g>
+  </g>
+</svg>

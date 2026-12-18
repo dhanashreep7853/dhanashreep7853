@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="t">
+  <title id="t">Experiment, build, deploy, improve</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090b10"/>
+      <stop offset="1" stop-color="#17102b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="g" cx="0.5" cy="0" r="0.8">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="200" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="200" rx="20" fill="url(#g)"/>
+  <rect x="0.5" y="0.5" width="1199" height="199" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="450" y="40" width="300" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="600" y="100" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#f1f4f9">Experiment · Build · Deploy · Improve</text>
+  <text x="600" y="150" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="20" fill="#7d8896" letter-spacing="4">DHANASHREE PATIL · 2026</text>
+</svg>

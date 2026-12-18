@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="t d">
+  <title id="t">Dhanashree Patil</title>
+  <desc id="d">Aspiring software developer. AI/ML, full-stack and civic-tech. Illustration of an original anime-style girl developer wearing headphones at a laptop.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090b10"/>
+      <stop offset="1" stop-color="#17102b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b2a8c"/>
+      <stop offset="1" stop-color="#1b1245"/>
+    </linearGradient>
+    <linearGradient id="iris" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#6d4bd8"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0.82" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowV" cx="0.05" cy="1" r="0.55">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="460" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="460" fill="url(#bg)"/>
+    <rect width="1200" height="460" fill="url(#grid)"/>
+    <rect width="1200" height="460" fill="url(#glowC)"/>
+    <rect width="1200" height="460" fill="url(#glowV)"/>
+
+    <!-- orbit rings behind the character -->
+    <g fill="none" stroke="url(#accent)" opacity="0.55">
+      <circle cx="990" cy="250" r="190" stroke-width="1.5" stroke-dasharray="4 10">
+        <animateTransform attributeName="transform" type="rotate" from="0 990 250" to="360 990 250" dur="60s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="990" cy="250" r="150" stroke-width="1" opacity="0.6"/>
+    </g>
+
+    <!-- floating code symbols -->
+    <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="700">
+      <text x="830" y="120" font-size="34" fill="#22d3ee" opacity="0.9">&lt;/&gt;
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="4s" repeatCount="indefinite"/></text>
+      <text x="1110" y="150" font-size="38" fill="#8b5cf6" opacity="0.9">{ }
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="5s" repeatCount="indefinite"/></text>
+      <text x="1090" y="360" font-size="30" fill="#22d3ee" opacity="0.8">AI
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="3.5s" repeatCount="indefinite"/></text>
+      <text x="800" y="330" font-size="28" fill="#8b5cf6" opacity="0.8">01
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 10;0 0" dur="4.5s" repeatCount="indefinite"/></text>
+    </g>
+    <g fill="#ffffff">
+      <circle cx="860" cy="200" r="2.5" opacity="0.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="1140" cy="260" r="2.5" opacity="0.8"><animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="900" cy="60" r="2" opacity="0.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="1050" cy="40" r="2" opacity="0.8"><animate attributeName="opacity" values="1;0.2;1" dur="2.5s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- ORIGINAL CHARACTER: anime-style girl developer -->
+    <g>
+      <!-- back hair -->
+      <path d="M900 215 C896 95 1084 95 1080 215 L1092 345 C1060 360 920 360 888 345 Z" fill="url(#hair)"/>
+      <!-- neck -->
+      <rect x="974" y="262" width="32" height="40" fill="#f2cdbb"/>
+      <!-- hoodie -->
+      <path d="M885 470 C885 345 935 300 990 300 C1045 300 1095 345 1095 470 Z" fill="#1c2742"/>
+      <path d="M960 300 C970 330 1010 330 1020 300" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linecap="round"/>
+      <path d="M975 322 L972 372 M1005 322 L1008 372" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+      <!-- face -->
+      <ellipse cx="990" cy="208" rx="56" ry="64" fill="#f8d9c9"/>
+      <!-- cheeks -->
+      <ellipse cx="958" cy="236" rx="12" ry="6" fill="#ff8fa8" opacity="0.35"/>
+      <ellipse cx="1022" cy="236" rx="12" ry="6" fill="#ff8fa8" opacity="0.35"/>
+      <!-- eyes -->
+      <g>
+        <ellipse cx="966" cy="214" rx="13" ry="18" fill="#150c2e"/>
+        <ellipse cx="966" cy="218" rx="10" ry="13" fill="url(#iris)"/>
+        <circle cx="962" cy="208" r="4.5" fill="#ffffff"/>
+        <circle cx="971" cy="223" r="2" fill="#ffffff" opacity="0.9"/>
+        <ellipse cx="1014" cy="214" rx="13" ry="18" fill="#150c2e"/>
+        <ellipse cx="1014" cy="218" rx="10" ry="13" fill="url(#iris)"/>
+        <circle cx="1010" cy="208" r="4.5" fill="#ffffff"/>
+        <circle cx="1019" cy="223" r="2" fill="#ffffff" opacity="0.9"/>
+        <path d="M950 200 Q966 190 982 198 M998 198 Q1014 190 1030 200" fill="none" stroke="#150c2e" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+      <!-- mouth -->
+      <path d="M981 245 Q990 253 999 245" fill="none" stroke="#c4575f" stroke-width="3" stroke-linecap="round"/>
+      <!-- bangs -->
+      <path d="M930 212 C922 108 1058 108 1050 212 C1044 178 1026 166 1004 152 C1002 178 982 188 962 168 C952 184 940 194 930 212 Z" fill="url(#hair)"/>
+      <path d="M978 112 C990 140 1000 150 1004 152" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+      <!-- side locks -->
+      <path d="M934 205 C922 265 918 310 912 352 L940 346 C946 300 950 255 952 218 Z" fill="url(#hair)"/>
+      <path d="M1046 205 C1058 265 1062 310 1068 352 L1040 346 C1034 300 1030 255 1028 218 Z" fill="url(#hair)"/>
+      <!-- headphones -->
+      <path d="M926 205 C922 112 1058 112 1054 205" fill="none" stroke="#22d3ee" stroke-width="9" stroke-linecap="round"/>
+      <rect x="914" y="190" width="20" height="50" rx="9" fill="#8b5cf6"/>
+      <rect x="1046" y="190" width="20" height="50" rx="9" fill="#8b5cf6"/>
+      <!-- laptop (back of lid, glowing logo) -->
+      <rect x="912" y="385" width="156" height="90" rx="8" fill="#0d1020" stroke="#22d3ee" stroke-width="2.5"/>
+      <text x="990" y="440" text-anchor="middle" font-family="'SFMono-Regular',Consolas,monospace" font-size="26" font-weight="700" fill="#22d3ee">&lt;/&gt;</text>
+    </g>
+
+    <!-- LEFT TEXT -->
+    <circle cx="76" cy="72" r="6" fill="#22d3ee"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <text x="96" y="79" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="20" fill="#9aa4b2" letter-spacing="3">ENGINEERING CONSOLE · ONLINE</text>
+
+    <text x="70" y="190" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="84" font-weight="800" fill="#f4f6fa" letter-spacing="-2">Dhanashree Patil</text>
+    <rect x="72" y="212" width="300" height="6" rx="3" fill="url(#accent)">
+      <animate attributeName="width" values="80;300;300" keyTimes="0;0.4;1" dur="2s" fill="freeze"/>
+    </rect>
+
+    <text x="70" y="272" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="600" fill="#dbe2ec">Aspiring Software Developer</text>
+    <text x="70" y="316" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" fill="#8b95a5">I build, deploy and improve real products.</text>
+
+    <!-- pills -->
+    <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="21" text-anchor="middle">
+      <rect x="70" y="346" width="120" height="42" rx="21" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee"/>
+      <text x="130" y="374" fill="#22d3ee">AI/ML</text>
+      <rect x="204" y="346" width="100" height="42" rx="21" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee"/>
+      <text x="254" y="374" fill="#22d3ee">NLP</text>
+      <rect x="318" y="346" width="160" height="42" rx="21" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6"/>
+      <text x="398" y="374" fill="#b8a2fb">Full-Stack</text>
+      <rect x="492" y="346" width="160" height="42" rx="21" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6"/>
+      <text x="572" y="374" fill="#b8a2fb">CivicTech</text>
+    </g>
+
+    <text x="70" y="430" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="20" fill="#6f7a8a">B.E. Computer Engineering (Data Science) · Maharashtra, India</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="459" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.1"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="320" viewBox="0 0 560 320" role="img" aria-labelledby="t">
+  <title id="t">Byte Busters: Fraud transaction detector</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10131b"/>
+      <stop offset="1" stop-color="#181233"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="0.9">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="560" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="560" height="320" rx="20" fill="url(#grid)"/>
+  <rect width="560" height="320" rx="20" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="559" height="319" rx="20" fill="none" stroke="#8b5cf6" stroke-opacity="0.45"/>
+  <text x="520" y="86" text-anchor="end" font-family="'SFMono-Regular',Consolas,monospace" font-size="72" font-weight="800" fill="#8b5cf6" fill-opacity="0.14">02</text>
+  <g font-family="'SFMono-Regular',Consolas,monospace" font-size="16">
+    <circle cx="44" cy="46" r="6" fill="#34d399"/>
+    <text x="60" y="52" fill="#aab4c2" letter-spacing="2">LIVE</text>
+  </g>
+  <text x="40" y="118" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="42" font-weight="800" fill="#f4f6fa">Byte Busters</text>
+  <text x="40" y="160" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="600" fill="#8b5cf6">Fraud transaction detector</text>
+  <text x="40" y="200" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa4b2">CatBoost, 5-fold CV, OOF F1 0.3488 (imbalanced data)</text>
+  <g font-family="'SFMono-Regular',Consolas,monospace" font-size="17" text-anchor="middle">
+    <rect x="40" y="244" width="97" height="38" rx="19" fill="#8b5cf6" fill-opacity="0.13" stroke="#8b5cf6" stroke-opacity="0.8"/>
+    <text x="88" y="269" fill="#e6eaf0">Python</text>
+    <rect x="149" y="244" width="118" height="38" rx="19" fill="#8b5cf6" fill-opacity="0.13" stroke="#8b5cf6" stroke-opacity="0.8"/>
+    <text x="208" y="269" fill="#e6eaf0">CatBoost</text>
+    <rect x="279" y="244" width="128" height="38" rx="19" fill="#8b5cf6" fill-opacity="0.13" stroke="#8b5cf6" stroke-opacity="0.8"/>
+    <text x="343" y="269" fill="#e6eaf0">Streamlit</text>
+  </g>
+</svg>
