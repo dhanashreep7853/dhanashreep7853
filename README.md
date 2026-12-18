@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Dhanashree Patil, aspiring software developer. AI/ML, full-stack and civic-tech." width="100%"/>
+<img src="hero.svg" alt="Dhanashree Patil, aspiring software developer. AI/ML, full-stack and civic-tech." width="100%"/>
 
 <br/>
 
@@ -18,7 +18,7 @@
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="divider.svg" alt="" width="100%"/>
 
 ## 👩‍💻 About
 
@@ -28,28 +28,28 @@ I like turning real problems into working software: a civic complaint platform, 
 
 > *I don't just learn technologies. I experiment, build, deploy, compete, collaborate and continuously improve.*
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="divider.svg" alt="" width="100%"/>
 
 ## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" align="center">
-<a href="https://muncivic.onrender.com"><img src="assets/card-muncivic.svg" alt="MunCivic: civic complaint platform built with Flask, PostgreSQL and Gemini AI. Live." width="100%"/></a>
+<a href="https://muncivic.onrender.com"><img src="card-muncivic.svg" alt="MunCivic: civic complaint platform built with Flask, PostgreSQL and Gemini AI. Live." width="100%"/></a>
 <br/><a href="https://muncivic.onrender.com"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/dhanashreep7853/MunCivic">Source code</a>
 </td>
 <td width="50%" align="center">
-<a href="https://bytebustersfraudtransactiondetector.streamlit.app/"><img src="assets/card-bytebusters.svg" alt="Byte Busters: fraud transaction detector using CatBoost and Streamlit. Live." width="100%"/></a>
+<a href="https://bytebustersfraudtransactiondetector.streamlit.app/"><img src="card-bytebusters.svg" alt="Byte Busters: fraud transaction detector using CatBoost and Streamlit. Live." width="100%"/></a>
 <br/><a href="https://bytebustersfraudtransactiondetector.streamlit.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/dhanashreep7853/ByteBusters_FraudTransactionDetector">Source code</a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<a href="https://newslens-ai-gddp2w5ztm9xiocxwtvmzp.streamlit.app/"><img src="assets/card-newslens.svg" alt="NewsLens AI: news classifier and summarizer using Scikit-learn and Groq. Live." width="100%"/></a>
+<a href="https://newslens-ai-gddp2w5ztm9xiocxwtvmzp.streamlit.app/"><img src="card-newslens.svg" alt="NewsLens AI: news classifier and summarizer using Scikit-learn and Groq. Live." width="100%"/></a>
 <br/><a href="https://newslens-ai-gddp2w5ztm9xiocxwtvmzp.streamlit.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/dhanashreep7853/newslens-ai">Source code</a>
 </td>
 <td width="50%" align="center">
-<a href="https://github.com/dhanashreep7853/FactoryPulse"><img src="assets/card-factorypulse.svg" alt="FactoryPulse: smart factory dashboard with FastAPI and React. In development." width="100%"/></a>
+<a href="https://github.com/dhanashreep7853/FactoryPulse"><img src="card-factorypulse.svg" alt="FactoryPulse: smart factory dashboard with FastAPI and React. In development." width="100%"/></a>
 <br/><a href="https://github.com/dhanashreep7853/FactoryPulse"><b>Source code</b></a> &nbsp;·&nbsp; in development
 </td>
 </tr>
@@ -83,7 +83,7 @@ flowchart LR
 
 </details>
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="divider.svg" alt="" width="100%"/>
 
 ## 🏆 Achievements
 
@@ -93,7 +93,7 @@ flowchart LR
 | 🛰️ **Smart India Hackathon 2026** | Participated with a team on an ISRO problem statement. |
 | ⚡ **Hackathons & competitions** | Regular participant in technical competitions, shipping AI/ML, NLP and CivicTech projects. |
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="divider.svg" alt="" width="100%"/>
 
 ## 🧰 Tech Stack
 
@@ -111,17 +111,17 @@ flowchart LR
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="divider.svg" alt="" width="100%"/>
 
 ## 🛰️ Right Now
 
-<img src="assets/now.svg" alt="Learning Java and backend. Building FactoryPulse. North star: become a founder." width="100%"/>
+<img src="now.svg" alt="Learning Java and backend. Building FactoryPulse. North star: become a founder." width="100%"/>
 
 <br/>
 
 **Open-source journey:** I'm learning in public through [GitHub Skills](https://skills.github.com/) courses (Actions, Pages, Codespaces, pull requests, merge conflicts, Copilot) and reading large codebases such as OpenMRS and Apache Dubbo. The Skills courses are guided practice, not open-source contributions.
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="divider.svg" alt="" width="100%"/>
 
 ## 📊 GitHub Stats
 
@@ -138,7 +138,7 @@ flowchart LR
 
 <sub>Stat cards come from free third-party services. If one is blank, refresh later; your profile always shows the real numbers.</sub>
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="divider.svg" alt="" width="100%"/>
 
 ## 📫 Contact
 
@@ -146,4 +146,4 @@ Open to internships, collaborations, hackathon teams and open-source work.
 
 **Email:** [pdhanshree84@gmail.com](mailto:pdhanshree84@gmail.com) &nbsp;·&nbsp; **LinkedIn:** [dhanashree-patil](https://linkedin.com/in/dhanashree-patil-28879932a)
 
-<img src="assets/footer.svg" alt="Experiment, build, deploy, improve" width="100%"/>
+<img src="footer.svg" alt="Experiment, build, deploy, improve" width="100%"/>
