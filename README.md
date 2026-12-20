@@ -136,7 +136,7 @@ flowchart LR
 
 </div>
 
-<sub>Stat cards come from free third-party services. If one is blank, refresh later; your profile always shows the real numbers.</sub>
+<!-- <sub>Stat cards come from free third-party services. If one is blank, refresh later; your profile always shows the real numbers.</sub> -->
 
 <img src="divider.svg" alt="" width="100%"/>
 
