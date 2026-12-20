@@ -132,7 +132,7 @@ flowchart LR
 
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=dhanashreep7853&theme=dark&hide_border=true&background=0d1020&ring=8b5cf6&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=dbe2ec&currStreakNum=dbe2ec&sideNums=dbe2ec&dates=7d8896" alt="GitHub contribution streak"/>
 
-<img src="https://ghchart.rshah.org/22d3ee/dhanashreep7853" alt="GitHub contribution calendar" width="100%"/>
+<!-- <img src="https://ghchart.rshah.org/22d3ee/dhanashreep7853" alt="GitHub contribution calendar" width="100%"/> -->
 
 </div>
 
