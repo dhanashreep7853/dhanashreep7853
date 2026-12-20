@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1600&color=22D3EE&center=true&vCenter=true&width=900&height=50&lines=I+turn+real+problems+into+deployed+products;AI%2FML+%C2%B7+NLP+%C2%B7+Full-Stack+%C2%B7+CivicTech;Hackathon+builder.+Future+founder." alt="Typing animation: I turn real problems into deployed products. AI/ML, NLP, Full-Stack, CivicTech. Hackathon builder. Future founder."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1600&color=22D3EE&center=true&vCenter=true&width=900&height=50&lines=I+turn+real+problems+into+deployed+products;AI%2FML+%C2%B7+NLP+%C2%B7+Full-Stack+%C2%B7+CivicTech;Hackathon+builder.+Future+founder." alt="Typing animation: I turn real problems into impactful solutions. AI/ML, open Source, Full-Stack, CivicTech. Hackathon builder. Future founder."/>
 
 <br/><br/>
 
@@ -24,7 +24,7 @@
 
 I'm a **Computer Engineering (Data Science)** student at **Vidyavardhini College of Engineering & Technology** (graduating 2028, CGPA 8.3).
 
-I like turning real problems into working software: a civic complaint platform, a fraud detector, a news classifier and a factory dashboard. My interests are **AI/ML, NLP, Java, backend and full-stack development**, and my goal is to **found a company that builds impactful technology**.
+I like turning real problems into working software: a civic complaint platform, a fraud detector, a news classifier and a factory dashboard. My interests are **AI/ML, Java, backend and full-stack development**, and my goal is to **found a company that builds impactful technology**.
 
 > *I don't just learn technologies. I experiment, build, deploy, compete, collaborate and continuously improve.*
 
