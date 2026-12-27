@@ -105,45 +105,29 @@ flowchart LR
 
 <div align="center">
 
-<h4>Languages</h4>
+<h4>💻 Languages</h4>
 
-<img src="https://img.shields.io/badge/Python-7e22ce?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Java-7e22ce?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/C%2B%2B-7e22ce?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/JavaScript-7e22ce?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/TypeScript-7e22ce?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/SQL-7e22ce?style=for-the-badge" alt="SQL"/>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css&theme=dark" alt="python, java, cpp, js, ts, html, css"/>
 
-<h4>Web and backend</h4>
+<img src="https://img.shields.io/badge/%F0%9F%97%84%EF%B8%8F%20SQL-6d28d9?style=for-the-badge" alt="SQL"/>
 
-<img src="https://img.shields.io/badge/HTML5-a21caf?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-a21caf?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
-<img src="https://img.shields.io/badge/React.js-a21caf?style=for-the-badge&logo=react&logoColor=white" alt="React.js"/>
-<img src="https://img.shields.io/badge/Flask-a21caf?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-<img src="https://img.shields.io/badge/FastAPI-a21caf?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Node.js-a21caf?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/REST%20APIs-a21caf?style=for-the-badge" alt="REST APIs"/>
+<h4>🌐 Web and backend</h4>
 
-<h4>AI and ML</h4>
+<img src="https://skillicons.dev/icons?i=react,nodejs,flask,fastapi&theme=dark" alt="react, nodejs, flask, fastapi"/>
 
-<img src="https://img.shields.io/badge/Machine%20Learning-be185d?style=for-the-badge" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/NLP-be185d?style=for-the-badge" alt="NLP"/>
-<img src="https://img.shields.io/badge/Scikit--learn-be185d?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-<img src="https://img.shields.io/badge/CatBoost-be185d?style=for-the-badge" alt="CatBoost"/>
-<img src="https://img.shields.io/badge/TF--IDF-be185d?style=for-the-badge" alt="TF-IDF"/>
-<img src="https://img.shields.io/badge/Gemini%20API-be185d?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
-<img src="https://img.shields.io/badge/Groq%20API-be185d?style=for-the-badge" alt="Groq API"/>
+<img src="https://img.shields.io/badge/%F0%9F%94%97%20REST%20APIs-6d28d9?style=for-the-badge" alt="REST APIs"/>
 
-<h4>Databases and tools</h4>
+<h4>🤖 AI and ML</h4>
 
-<img src="https://img.shields.io/badge/PostgreSQL-6d28d9?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/MySQL-6d28d9?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/Git-6d28d9?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/Docker-6d28d9?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/Streamlit-6d28d9?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-<img src="https://img.shields.io/badge/Render-6d28d9?style=for-the-badge&logo=render&logoColor=white" alt="Render"/>
-<img src="https://img.shields.io/badge/Cloudinary-6d28d9?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
+<img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="sklearn"/>
+
+<img src="https://img.shields.io/badge/%F0%9F%A7%A0%20Machine%20Learning-6d28d9?style=for-the-badge" alt="Machine Learning"/> <img src="https://img.shields.io/badge/%F0%9F%92%AC%20NLP-6d28d9?style=for-the-badge" alt="NLP"/> <img src="https://img.shields.io/badge/%F0%9F%90%B1%20CatBoost-6d28d9?style=for-the-badge" alt="CatBoost"/> <img src="https://img.shields.io/badge/%F0%9F%93%8A%20TF--IDF-6d28d9?style=for-the-badge" alt="TF-IDF"/> <img src="https://img.shields.io/badge/Gemini%20API-6d28d9?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/> <img src="https://img.shields.io/badge/%E2%9A%A1%20Groq%20API-6d28d9?style=for-the-badge" alt="Groq API"/>
+
+<h4>🛠️ Databases and tools</h4>
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,docker&theme=dark" alt="postgres, mysql, git, github, docker"/>
+
+<img src="https://img.shields.io/badge/Streamlit-6d28d9?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/> <img src="https://img.shields.io/badge/Render-6d28d9?style=for-the-badge&logo=render&logoColor=white" alt="Render"/> <img src="https://img.shields.io/badge/Cloudinary-6d28d9?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
 
 </div>
 
