@@ -2,16 +2,16 @@
   <title id="t">Experiment, build, deploy, improve</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#090b10"/>
-      <stop offset="1" stop-color="#17102b"/>
+      <stop offset="0" stop-color="#07040c"/>
+      <stop offset="1" stop-color="#220b36"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="1" stop-color="#8b5cf6"/>
+      <stop offset="0" stop-color="#ff5cc8"/>
+      <stop offset="1" stop-color="#a855f7"/>
     </linearGradient>
     <radialGradient id="g" cx="0.5" cy="0" r="0.8">
-      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.3"/>
-      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="1200" height="200" rx="20" fill="url(#bg)"/>

@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="Section divider">
-  <defs>
-    <linearGradient id="l" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.7"/>
-      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect x="60" y="11" width="1080" height="2" fill="url(#l)"/>
-  <rect x="592" y="8" width="16" height="8" rx="2" fill="#8b5cf6"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24"><rect x="60" y="11" width="1080" height="2" fill="#a855f7" opacity=".4"/><circle cy="12" r="5" fill="#ff5cc8"><animate attributeName="cx" values="60;1140;60" dur="6s" begin="0s" repeatCount="indefinite"/></circle><circle cy="12" r="3" fill="#ffb27a"><animate attributeName="cx" values="1140;60;1140" dur="6s" begin="0s" repeatCount="indefinite"/></circle></svg>

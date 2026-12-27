@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="hero.svg" alt="Dhanashree Patil, aspiring software developer. AI/ML, full-stack and civic-tech." width="100%"/>
+<img src="banner.svg" alt="Dhanashree Patil, SoloEmpire. Build something great. Code, create, conquer." width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1600&color=22D3EE&center=true&vCenter=true&width=900&height=50&lines=I+turn+real+problems+into+deployed+products;AI%2FML+%C2%B7+NLP+%C2%B7+Full-Stack+%C2%B7+CivicTech;Hackathon+builder.+Future+founder." alt="Typing animation: I turn real problems into impactful solutions. AI/ML, open Source, Full-Stack, CivicTech. Hackathon builder. Future founder."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1600&color=FF5CC8&center=true&vCenter=true&width=900&height=50&lines=I+turn+real+problems+into+deployed+products;AI%2FML+%C2%B7+NLP+%C2%B7+Full-Stack+%C2%B7+CivicTech;Hackathon+builder.+Future+founder." alt="Typing animation: I turn real problems into impactful solutions. AI/ML, open Source, Full-Stack, CivicTech. Hackathon builder. Future founder."/>
 
 <br/><br/>
 
 <a href="https://linkedin.com/in/dhanashree-patil-28879932a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:pdhanshree84@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/dhanashreep7853/my_portfolio"><img src="https://img.shields.io/badge/Portfolio-View-22d3ee?style=for-the-badge&logo=githubpages&logoColor=0b0d12" alt="Portfolio"/></a>
+<a href="mailto:pdhanshree84@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-a855f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/dhanashreep7853/my_portfolio"><img src="https://img.shields.io/badge/Portfolio-View-ff5cc8?style=for-the-badge&logo=githubpages&logoColor=0b0612" alt="Portfolio"/></a>
 
 <br/><br/>
 
@@ -21,6 +21,8 @@
 <img src="divider.svg" alt="" width="100%"/>
 
 ## 👩‍💻 About
+
+<div align="center"><img src="terminal.svg" alt="Terminal: Dhanashree Patil. Python, Java, TypeScript, Flask, FastAPI, React. Building FactoryPulse." width="85%"/></div>
 
 I'm a **Computer Engineering (Data Science)** student at **Vidyavardhini College of Engineering & Technology** (graduating 2028, CGPA 8.3).
 
@@ -103,11 +105,11 @@ flowchart LR
 
 <br/>
 
-![Pandas](https://img.shields.io/badge/Pandas-0b0d12?style=for-the-badge&logo=pandas&logoColor=22d3ee)
-![NumPy](https://img.shields.io/badge/NumPy-0b0d12?style=for-the-badge&logo=numpy&logoColor=22d3ee)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0b0d12?style=for-the-badge&logo=scikitlearn&logoColor=8b5cf6)
-![Plotly](https://img.shields.io/badge/Plotly-0b0d12?style=for-the-badge&logo=plotly&logoColor=8b5cf6)
-![Streamlit](https://img.shields.io/badge/Streamlit-0b0d12?style=for-the-badge&logo=streamlit&logoColor=22d3ee)
+![Pandas](https://img.shields.io/badge/Pandas-0b0612?style=for-the-badge&logo=pandas&logoColor=ff5cc8)
+![NumPy](https://img.shields.io/badge/NumPy-0b0612?style=for-the-badge&logo=numpy&logoColor=ff5cc8)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0b0612?style=for-the-badge&logo=scikitlearn&logoColor=a855f7)
+![Plotly](https://img.shields.io/badge/Plotly-0b0612?style=for-the-badge&logo=plotly&logoColor=a855f7)
+![Streamlit](https://img.shields.io/badge/Streamlit-0b0612?style=for-the-badge&logo=streamlit&logoColor=ff5cc8)
 
 </div>
 
@@ -127,16 +129,25 @@ flowchart LR
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=dhanashreep7853&show_icons=true&hide_border=true&bg_color=0d1020&title_color=22d3ee&icon_color=8b5cf6&text_color=dbe2ec&ring_color=22d3ee&text_bold=false" alt="GitHub stats for dhanashreep7853"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanashreep7853&layout=donut&hide_border=true&bg_color=0d1020&title_color=22d3ee&text_color=dbe2ec" alt="Most used languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=dhanashreep7853&show_icons=true&hide_border=true&bg_color=0b0612&title_color=ff5cc8&icon_color=a855f7&text_color=dbe2ec&ring_color=ff5cc8&text_bold=false" alt="GitHub stats for dhanashreep7853"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanashreep7853&layout=donut&hide_border=true&bg_color=0b0612&title_color=ff5cc8&text_color=dbe2ec" alt="Most used languages"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=dhanashreep7853&theme=dark&hide_border=true&background=0d1020&ring=8b5cf6&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=dbe2ec&currStreakNum=dbe2ec&sideNums=dbe2ec&dates=7d8896" alt="GitHub contribution streak"/>
+<img height="170" src="https://streak-stats.demolab.com/?user=dhanashreep7853&theme=dark&hide_border=true&background=0b0612&ring=a855f7&fire=ff5cc8&currStreakLabel=ff5cc8&sideLabels=dbe2ec&currStreakNum=dbe2ec&sideNums=dbe2ec&dates=7d8896" alt="GitHub contribution streak"/>
 
-<!-- <img src="https://ghchart.rshah.org/22d3ee/dhanashreep7853" alt="GitHub contribution calendar" width="100%"/> -->
+<!-- <img src="https://ghchart.rshah.org/ff5cc8/dhanashreep7853" alt="GitHub contribution calendar" width="100%"/> -->
 
 </div>
 
 <!-- <sub>Stat cards come from free third-party services. If one is blank, refresh later; your profile always shows the real numbers.</sub> -->
+
+<img src="divider.svg" alt="" width="100%"/>
+
+## 🐍 Snake Eats My Commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhanashreep7853/dhanashreep7853/output/snake-dark.svg"/>
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/dhanashreep7853/dhanashreep7853/output/snake.svg" width="100%"/>
+</picture>
 
 <img src="divider.svg" alt="" width="100%"/>
 
