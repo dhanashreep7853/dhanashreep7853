@@ -4,17 +4,21 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1600&color=FF5CC8&center=true&vCenter=true&width=900&height=50&lines=I+turn+real+problems+into+deployed+products;AI%2FML+%C2%B7+NLP+%C2%B7+Full-Stack+%C2%B7+CivicTech;Hackathon+builder.+Future+founder." alt="Typing animation: I turn real problems into impactful solutions. AI/ML, open Source, Full-Stack, CivicTech. Hackathon builder. Future founder."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1600&color=FF5CC8&center=true&vCenter=true&width=900&height=50&lines=I+turn+real+problems+into+deployed+products.;Competition+builder.+Future+founder.;Opportunity+never+comes+twice%2C+so+grab+it.;Let%27s+give+100%25+one+more+time." alt="I turn real problems into deployed products. Competition builder. Future founder. Opportunity never comes twice, so grab it. Let's give 100% one more time."/>
 
 <br/><br/>
 
 <a href="https://linkedin.com/in/dhanashree-patil-28879932a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/dhanashreep1817/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 <a href="mailto:pdhanshree84@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-a855f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/dhanashreep7853/my_portfolio"><img src="https://img.shields.io/badge/Portfolio-View-ff5cc8?style=for-the-badge&logo=githubpages&logoColor=0b0612" alt="Portfolio"/></a>
 
 <br/><br/>
 
-**[Projects](#-featured-projects)** &nbsp;·&nbsp; **[Stack](#-tech-stack)** &nbsp;·&nbsp; **[Achievements](#-achievements)** &nbsp;·&nbsp; **[Now](#-right-now)** &nbsp;·&nbsp; **[Stats](#-github-stats)** &nbsp;·&nbsp; **[Contact](#-contact)**
+<a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-a855f7?style=for-the-badge" alt="Projects"/></a>
+<a href="#-tech-stack"><img src="https://img.shields.io/badge/Tech%20Stack-c026d3?style=for-the-badge" alt="Tech Stack"/></a>
+<a href="#-achievements"><img src="https://img.shields.io/badge/Achievements-db2777?style=for-the-badge" alt="Achievements"/></a>
+<a href="#-contact"><img src="https://img.shields.io/badge/Contact-ea580c?style=for-the-badge" alt="Contact"/></a>
 
 </div>
 
@@ -22,7 +26,7 @@
 
 ## 👩‍💻 About
 
-<div align="center"><img src="terminal.svg" alt="Terminal: Dhanashree Patil. Python, Java, TypeScript, Flask, FastAPI, React. Building FactoryPulse." width="85%"/></div>
+<div align="center"><img src="terminal.svg" alt="Terminal: Dhanashree Patil. Python, Java, TypeScript, Flask, FastAPI, React. Building real-world products." width="85%"/></div>
 
 I'm a **Computer Engineering (Data Science)** student at **Vidyavardhini College of Engineering & Technology** (graduating 2028, CGPA 8.3).
 
@@ -51,8 +55,8 @@ I like turning real problems into working software: a civic complaint platform, 
 <br/><a href="https://newslens-ai-gddp2w5ztm9xiocxwtvmzp.streamlit.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/dhanashreep7853/newslens-ai">Source code</a>
 </td>
 <td width="50%" align="center">
-<a href="https://github.com/dhanashreep7853/FactoryPulse"><img src="card-factorypulse.svg" alt="FactoryPulse: smart factory dashboard with FastAPI and React. In development." width="100%"/></a>
-<br/><a href="https://github.com/dhanashreep7853/FactoryPulse"><b>Source code</b></a> &nbsp;·&nbsp; in development
+<img src="card-factorypulse.svg" alt="FactoryPulse: smart factory dashboard with FastAPI and React. In development." width="100%"/>
+<br/>In development
 </td>
 </tr>
 </table>
@@ -101,44 +105,47 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,ts,js,flask,fastapi,react,vite,postgres,git,github,githubactions&theme=dark&perline=12" alt="Technology icons: Python, Java, TypeScript, JavaScript, Flask, FastAPI, React, Vite, PostgreSQL, Git, GitHub, GitHub Actions"/>
+<h4>Languages</h4>
 
-<br/>
+<img src="https://img.shields.io/badge/Python-7e22ce?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Java-7e22ce?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/C%2B%2B-7e22ce?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/JavaScript-7e22ce?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/TypeScript-7e22ce?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/SQL-7e22ce?style=for-the-badge" alt="SQL"/>
 
-![Pandas](https://img.shields.io/badge/Pandas-0b0612?style=for-the-badge&logo=pandas&logoColor=ff5cc8)
-![NumPy](https://img.shields.io/badge/NumPy-0b0612?style=for-the-badge&logo=numpy&logoColor=ff5cc8)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0b0612?style=for-the-badge&logo=scikitlearn&logoColor=a855f7)
-![Plotly](https://img.shields.io/badge/Plotly-0b0612?style=for-the-badge&logo=plotly&logoColor=a855f7)
-![Streamlit](https://img.shields.io/badge/Streamlit-0b0612?style=for-the-badge&logo=streamlit&logoColor=ff5cc8)
+<h4>Web and backend</h4>
+
+<img src="https://img.shields.io/badge/HTML5-a21caf?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-a21caf?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
+<img src="https://img.shields.io/badge/React.js-a21caf?style=for-the-badge&logo=react&logoColor=white" alt="React.js"/>
+<img src="https://img.shields.io/badge/Flask-a21caf?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+<img src="https://img.shields.io/badge/FastAPI-a21caf?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Node.js-a21caf?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/REST%20APIs-a21caf?style=for-the-badge" alt="REST APIs"/>
+
+<h4>AI and ML</h4>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-be185d?style=for-the-badge" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/NLP-be185d?style=for-the-badge" alt="NLP"/>
+<img src="https://img.shields.io/badge/Scikit--learn-be185d?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/CatBoost-be185d?style=for-the-badge" alt="CatBoost"/>
+<img src="https://img.shields.io/badge/TF--IDF-be185d?style=for-the-badge" alt="TF-IDF"/>
+<img src="https://img.shields.io/badge/Gemini%20API-be185d?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
+<img src="https://img.shields.io/badge/Groq%20API-be185d?style=for-the-badge" alt="Groq API"/>
+
+<h4>Databases and tools</h4>
+
+<img src="https://img.shields.io/badge/PostgreSQL-6d28d9?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MySQL-6d28d9?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Git-6d28d9?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Docker-6d28d9?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Streamlit-6d28d9?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Render-6d28d9?style=for-the-badge&logo=render&logoColor=white" alt="Render"/>
+<img src="https://img.shields.io/badge/Cloudinary-6d28d9?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
 
 </div>
-
-<img src="divider.svg" alt="" width="100%"/>
-
-## 🛰️ Right Now
-
-<img src="now.svg" alt="Learning Java and backend. Building FactoryPulse. North star: become a founder." width="100%"/>
-
-<br/>
-
-**Open-source journey:** I'm learning in public through [GitHub Skills](https://skills.github.com/) courses (Actions, Pages, Codespaces, pull requests, merge conflicts, Copilot) and reading large codebases such as OpenMRS and Apache Dubbo. The Skills courses are guided practice, not open-source contributions.
-
-<img src="divider.svg" alt="" width="100%"/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=dhanashreep7853&show_icons=true&hide_border=true&bg_color=0b0612&title_color=ff5cc8&icon_color=a855f7&text_color=dbe2ec&ring_color=ff5cc8&text_bold=false" alt="GitHub stats for dhanashreep7853"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanashreep7853&layout=donut&hide_border=true&bg_color=0b0612&title_color=ff5cc8&text_color=dbe2ec" alt="Most used languages"/>
-
-<img height="170" src="https://streak-stats.demolab.com/?user=dhanashreep7853&theme=dark&hide_border=true&background=0b0612&ring=a855f7&fire=ff5cc8&currStreakLabel=ff5cc8&sideLabels=dbe2ec&currStreakNum=dbe2ec&sideNums=dbe2ec&dates=7d8896" alt="GitHub contribution streak"/>
-
-<!-- <img src="https://ghchart.rshah.org/ff5cc8/dhanashreep7853" alt="GitHub contribution calendar" width="100%"/> -->
-
-</div>
-
-<!-- <sub>Stat cards come from free third-party services. If one is blank, refresh later; your profile always shows the real numbers.</sub> -->
 
 <img src="divider.svg" alt="" width="100%"/>
 
@@ -153,8 +160,14 @@ flowchart LR
 
 ## 📫 Contact
 
+<div align="center">
+
 Open to internships, collaborations, hackathon teams and open-source work.
 
-**Email:** [pdhanshree84@gmail.com](mailto:pdhanshree84@gmail.com) &nbsp;·&nbsp; **LinkedIn:** [dhanashree-patil](https://linkedin.com/in/dhanashree-patil-28879932a)
+<a href="https://linkedin.com/in/dhanashree-patil-28879932a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="mailto:pdhanshree84@gmail.com"><img src="https://img.shields.io/badge/Email-a855f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.instagram.com/dhanashreep1817/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+
+</div>
 
 <img src="footer.svg" alt="Experiment, build, deploy, improve" width="100%"/>
